@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/static/css/main.5a9396c1.css",
+    "main.js": "/static/js/main.b61c0f11.js",
+    "static/js/453.3f5358a8.chunk.js": "/static/js/453.3f5358a8.chunk.js",
+    "static/media/Rummy91.webp": "/static/media/Rummy91.8ad9c6360607e471e5d3.webp",
+    "static/media/allgames.png": "/static/media/allgames.0020378008899c85fca2.png",
+    "static/media/yn777.png": "/static/media/yn777.83c266ee37ba585a0f22.png",
+    "static/media/JaihoArcade.png": "/static/media/JaihoArcade.524f412f413d593a7b47.png",
+    "static/media/All Yono Apps.webp": "/static/media/All Yono Apps.fcdf9ea2053d811b349c.webp",
+    "static/media/JaihoSlots.webp": "/static/media/JaihoSlots.89528f14741102e2891a.webp",
+    "static/media/Jaiho Rummy.webp": "/static/media/Jaiho Rummy.debba8e2b451a7d119c5.webp",
+    "static/media/ABCRummy.webp": "/static/media/ABCRummy.83987f14831aded902fd.webp",
+    "static/media/JaihoSpin.webp": "/static/media/JaihoSpin.115f5cbe4721d0fadd2b.webp",
+    "index.html": "/index.html",
+    "main.5a9396c1.css.map": "/static/css/main.5a9396c1.css.map",
+    "main.b61c0f11.js.map": "/static/js/main.b61c0f11.js.map",
+    "453.3f5358a8.chunk.js.map": "/static/js/453.3f5358a8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5a9396c1.css",
+    "static/js/main.b61c0f11.js"
+  ]
+}
